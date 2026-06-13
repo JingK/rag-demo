@@ -1,0 +1,16 @@
+Acme Robotics — Support and Policies
+
+Returns: Acme Robotics offers a 30-day return policy. You may return any
+robot within 30 days of delivery for a full refund, as long as the original
+PowerCell battery is included. Shipping for returns is free.
+
+Warranty: Every Acme robot comes with a two-year warranty that covers
+manufacturing defects. The warranty does not cover water damage or damage
+from drops.
+
+Repairs: Because Acme robots are designed for home repair, replacement parts
+can be ordered directly from the Acme website. The most commonly replaced
+part is the brush module on the DustBuddy, which costs $19.
+
+Support hours: Acme phone support is available Monday through Friday, 8am to
+6pm Pacific Time. Email support is answered within one business day.

@@ -1,0 +1,13 @@
+Acme Robotics — Company Overview
+
+Acme Robotics is a fictional company founded in 2021 in Portland, Oregon.
+The company designs friendly home-assistant robots. Its mission is to make
+household chores effortless for everyone.
+
+The CEO of Acme Robotics is Dana Whitfield. The company has 240 employees
+as of 2026 and is privately held. Acme's headquarters is a converted
+warehouse in the Pearl District of Portland.
+
+Acme's company values are: safety first, repairability, and quiet operation.
+Every Acme robot is designed to be repaired at home with a standard
+screwdriver, and no robot is allowed to exceed 35 decibels during normal use.

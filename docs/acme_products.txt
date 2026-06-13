@@ -1,0 +1,15 @@
+Acme Robotics — Products
+
+Acme Robotics sells three home robots.
+
+1. DustBuddy — a small vacuuming robot. It runs for 90 minutes on a charge
+   and empties itself into a sealed bin. Price: $399.
+
+2. GreenThumb — a plant-watering robot for indoor gardens. It can care for
+   up to 20 potted plants and refills from any standard sink. Price: $549.
+
+3. ChefMate — a kitchen-prep robot that chops vegetables and measures
+   ingredients. It is the only Acme robot with a built-in scale. Price: $899.
+
+All three robots share the same rechargeable battery, the Acme PowerCell,
+which is sold separately for $59 and takes two hours to fully charge.
